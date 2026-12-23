@@ -9,6 +9,7 @@ I build data pipelines and deployments that are reliable, reproducible and autom
 - [Paris Metro Resilience](https://github.com/pierrick-vignal/paris-metro-resilience) – graph analysis of passenger flows on the Paris metro with pandas and networkx; ranks the most critical inter-stations, plus a GNN experiment for shortest paths on disrupted networks, compared with exact baselines (team project, the GNN part is mine).
 - [Data Battle 2024](https://github.com/pierrick-vignal/data-battle-energy-matching) – NLP matching of industrial needs to energy-saving solutions with TF-IDF and spaCy (team project).
 - [Real-estate data pipeline on AWS](https://github.com/pierrick-vignal/dvf-real-estate-pipeline-aws) – French open data on property sales (Hérault, 2024): S3, Glue and Athena, star schema built with dbt (28/28 tests), Terraform with remote state, Airflow DAG run locally, cost report and sample analysis.
+- [Bobine](https://github.com/pierrick-vignal/bobine-film-tracker) – self-hosted film and series tracker (FastAPI, SQLite): repeatable import of 13,149 viewings, TMDB enrichment, statistics and rating estimates by ridge regression, with a demo library.
 
 ### HPC & performance
 
